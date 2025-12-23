@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            background-image:url(brown\ bg.jpg) ;
+        }
+        legend{
+          background-color: rgb(10, 240, 198);
+          border-radius: 12px 0px 12px 0px;
+          margin: 10px;
+          font-size: 20px;
+          background-image: linear-gradient(to right, #0000FF, #FF0000);
+        }
+        fieldset{
+            border-radius: 10px;
+        }
+    </style>
+    <title>online job application form</title>
+</head>
+<body>
+   
+    <h1 align="center">ONLINE JOB APPLICATION FORM</h1>
+    <hr>
+    <form id="form-1">
+        <fieldset>
+            <legend>personal information</legend>
+                <table cellpadding="10px" width="100%">
+                    <tr>
+                        <td><label>first Name</label> </td>
+                        <td><input type="text" id="fname" name="first name"></td>
+                        <td><label>Middlle Name</label> </td>
+                        <td><input type="text" name="middle name" id="mname"> </td>
+                        <td><label>Last Name</label> </td>
+                        <td><input type="text" name="last name" id="lname"> </td>
+                    </tr> 
+                    <tr>
+                        <td><label>Father Name</label></td>
+                        <td><input type="text" name="father name" id="father"></td>
+                        <td><label>Mother Name</label></td>
+                        <td><input type="text" name="mother name" id="mother"></td>
+                    </tr>
+                    <tr>
+                        <td><label>Current Address</label></td>
+                        <td><textarea name="Current address" id="caddress"></textarea></td>
+                        <td><label>Permanent Address</label></td>
+                        <td><textarea name="Permanent address" id="paddress"></textarea></td>
+                    </tr>
+                    <tr><td>Phone Numbers</td></tr>
+                    <tr>
+                        <td><label>Landline Number</label></td>
+                        <td><input type="number" id="landline"></td>
+                        <td><label>Mobile Number</label></td>
+                        <td><input type="number" id="Mobile"></td>
+                    </tr>
+                    <tr>
+                        <td><label>Date Of Birth</label></td>
+                        <td><input type="date" id="dob"></td>
+                        <td><label>Place Of Birth</label></td>
+                        <td><input type="text" name="place of birth" id="pob"></td>
+                    </tr>
+                    <tr>
+                        <td><label>Select Gender</label></td>
+                        <td></td>
+                        <td></td>
+                        <td><input type="radio" name="gender" id="male">Male
+                            <input type="radio" name="gender" id="female">female</td>
+                    </tr>
+                    <tr>
+                        <td><label>Highest qualification</label></td>
+                        <td><input type="text" name="qualification" id="qualification"></td>
+                        <td><label>Year of Passing</label></td>
+                        <td><input type="date" id="yop"></td>
+                    </tr>
+                    <tr>
+                        <td><label>Languages known</label></td>
+                        <td></td>
+                        <td><input type="checkbox" id="telugu">Telugu</td>
+                        <td><input type="checkbox" id="hindi">Hindi</td>
+                        <td><input type="checkbox" id="english">English</td>
+                    </tr>
+                    <tr>
+                        <td>Select you hobbies</td>
+                        <td></td>
+                        <td><input type="checkbox" id="eating">Eating</td>
+                        <td><input type="checkbox" id="coding">Coding</td>
+                        <td><input type="checkbox" id="sleeping">Sleeping</td>
+                    </tr>
+                    <tr>
+                        <td>About yourself</td>
+                        <td><textarea name="yourself"></textarea></td>
+                    </tr>
+                    <tr>
+                        <td>Nationality</td>
+                        <td><select>
+                        <option>Indian</option>
+                        <option>Italian</option>
+                        <option>Russian</option>
+                        <option>American</option>
+                        <option>UK</option>
+                        <option>Japanese</option>
+                        </select></td>
+                    </tr>
+                    <tr>
+                        <td>Aadhar Card</td>
+                        <td><input type="text" name="aadhar no" id="aadhar"></td>
+                        <td>PANCARD Number</td>
+                        <td><input type="text" name="pan no" id="pan"></td>
+                    </tr>
+                </table>
+        </fieldset>
+   <br><br>
+    
+
+        <fieldset>
+            <legend>Education Details</legend>
+            <table cellpadding="20px" width="100%">
+              <tr>
+                <th>S.No</th>
+                <th>Qualifications</th>
+                <th>Institute/University</th>
+                <th>Year of Passing</th>
+                <th>Marks(%)</th>
+              </tr>
+              <tr>
+                <td>1</td>
+                <td><input type="text" name="qualification"></td>
+                <td><input type="text" name="University"></td>
+                <td><input type="date" name="passedout"></td>
+                <td><input type="text" name="marks"></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td><input type="text" name="qualification"></td>
+                <td><input type="text" name="University"></td>
+                <td><input type="date" name="passedout"></td>
+                <td><input type="text" name="marks"></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td><input type="text" name="qualification"></td>
+                <td><input type="text" name="University"></td>
+                <td><input type="date" name="passedout"></td>
+                <td><input type="text" name="marks"></td>
+              </tr>
+            </table>
+        </fieldset>
+   <br><br>
+
+
+
+        <fieldset>
+            <legend>Work Experience</legend>
+            <table cellpadding="20px" width="100%">
+                <tr>
+                    <th>S.No</th>
+                    <th>Company</th>
+                    <th>Work/Roles</th>
+                    <th>From Date</th>
+                    <th>To Date</th>
+                </tr>
+                <tr>
+                <td>1</td>
+                <td><textarea name="company"></textarea></td>
+                <td><textarea name="workin roles"></textarea></td>
+                <td><input type="date" name="passedout"></td>
+                <td><input type="text" name="marks"></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td><textarea name="company"></textarea></td>
+                <td><textarea name="workin roles"></textarea></td>
+                <td><input type="date" name="passedout"></td>
+                <td><input type="text" name="marks"></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td><textarea name="company"></textarea></td>
+                <td><textarea name="workin roles"></textarea></td>
+                <td><input type="date" name="passedout"></td>
+                <td><input type="text" name="marks"></td>
+              </tr>
+            </table>
+        </fieldset>
+   <br><br>
+
+
+  
+        <fieldset>
+            <legend>Other Details</legend>
+            <table cellpadding="20px" width="100%">
+                <tr>
+                    <td><label>Job type</label></td>
+                    <td><input type="radio" name="job type"> Permanent</td>
+                    <td><input type="radio" name="job type"> Contract</td>
+                    <td><input type="radio" name="job type"> Other</td>
+                </tr>
+                <tr>
+                    <td><label>Date Of Joining</label></td>
+                    <td><input type="date" name="date of joining"></td>
+                    <td><label>Time Of Joining</label></td>
+                    <td><input type="time" name="time of joining"></td>
+                </tr>
+                <tr>
+                    <td><label>Preffered job locations</label></td>
+                    <td><input type="radio" name="job location"> Hyderabad</td>
+                    <td><input type="radio" name="job location"> Bangalore</td>
+                    <td><input type="radio" name="job location"> Others</td>
+                </tr>
+                <tr>
+                    <td><label>Willing to Replace to Hyderabad?</label></td>
+                    <td><input type="radio" name="relocation"> Yes</td>
+                    <td><input type="radio" name="relocation"> No</td>
+                </tr>
+                <tr>
+                     <td>Iam here declaring that all the above<br>
+                        metioned inforamtion is true as per my knowledge
+                    </td>
+                </tr>
+                <tr>
+                   <td colspan="2" align="center"> <button id="sub" onclick="submitbutton()">submit</button></td>
+                   <td colspan="2"><button>Reset</button></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+    <h3 id="myh3"></h3>
+
+    
+    <!--script code -->
+    <script src="jobapply.js">
+        
+    
+        
+        
+    </script>
+</body>
+</html>
